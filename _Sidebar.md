@@ -1,4 +1,4 @@
-# [Startseite](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki)
+# [[images/icons/book.png]] [Startseite](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki)
 ## [Tutorial](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/tutorial)
 1. [Menü](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/menü)
 2. [Projekt editieren](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Projekt-editieren)
