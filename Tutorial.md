@@ -1,7 +1,7 @@
 #**Tutorial**
 
  1. [Menü](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/menü)
-	- [Allgemeine Informationen](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/)
+	- [Allgemeine Informationen](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Allgemeine-Informationen)
 	- [Grund- und Dachfläche](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/)
 	- [Holzmaterial](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/)
 	- [Montage](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/)
