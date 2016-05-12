@@ -1,4 +1,4 @@
-[[images/projectInformations.PNG]]
+[[images/tutorial/projectInformations.png]]
 
 1. Auftraggeber unter den vorhandenen Kunden suchen
 2. Neuen Auftraggeber anlegen
