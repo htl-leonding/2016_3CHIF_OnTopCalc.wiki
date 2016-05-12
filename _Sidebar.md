@@ -1,7 +1,5 @@
-[**Startseite**](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki)
-
-[**Tutorial**](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/tutorial)
-
+# [Startseite](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki)
+## [Tutorial](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/tutorial)
 1. [Menü](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/menü)
 2. [Projekt editieren](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Projekt-editieren)
  - [Allgemeine Informationen](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Allgemeine-Informationen)
