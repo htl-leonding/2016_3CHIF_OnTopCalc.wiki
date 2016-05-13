@@ -8,8 +8,6 @@
 
 ## Kalkulationsassistent für Zimmerei und Dachdeckerbetriebe ##
 
- - Über das Projekt
- -  Über uns
 
 [**Tutorial**](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/tutorial)
 
