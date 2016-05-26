@@ -1,4 +1,5 @@
 #**Tutorial**
+[[images/tutorial/bubble.png]] Drücken Sie in der Applikation *F1* um zu dieser Hilfe zu gelangen!
 
 1. [Menü](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/menü)
 	- [Allgemeine Informationen](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Allgemeine-Informationen)
