@@ -12,3 +12,5 @@
 5. [Produktliste](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Produktliste)
 6. [Auftraggeber](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Auftraggeber)
 7. [Optionen](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Optionen)
+
+## [[images/icons/bubble.png]] [FAQ](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/FAQ)
