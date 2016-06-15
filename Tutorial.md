@@ -1,7 +1,11 @@
+<p align='center'>
+<img src='https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/images/icons/bookBig.png' height='128px'/>
+</p>
+
 #**Tutorial**
 
 1. [Menü](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/menü)
-2. [Projekt editieren](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Projekt-editieren)
+2. Projekt editieren
  - [Allgemeine Informationen](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Allgemeine-Informationen)
  - [Holzmaterial](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/Holzmaterial)
  - Montage
