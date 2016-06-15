@@ -1,5 +1,5 @@
 <p align='center'>
-<img src='https://www.dropbox.com/s/b4e9bl2dxebqswk/logomini.png?dl=1'/>
+<img src='https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/images/icons/bubbleBig.png' height='128px'/>
 </p>
 **FAQ**
 ==========
