@@ -8,7 +8,7 @@
 
 ## Kalkulationsassistent für Zimmerei und Dachdeckerbetriebe ##
 
-###Aktuelle Version: [_0.9.1_](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/releases)
+###Aktuelle Version: [_1.0.0_](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/releases)
 
 <img src='https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/images/icons/bookBig.png' height='100px'/>
 ##[Tutorial](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/tutorial)
