@@ -11,4 +11,4 @@
 <img src='https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/images/icons/bookBig.png' height='100px'/>
 ##[Tutorial](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/tutorial)
 
-###Aktuelle Version: [_0.9.2_](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/releases)
+###Aktuelle Version: [_0.9.1_](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/releases)
