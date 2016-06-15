@@ -8,9 +8,5 @@
 
 ## Kalkulationsassistent für Zimmerei und Dachdeckerbetriebe ##
 
-
-<div align='center'>
-<div style='background-color:lawngreen'>
-   <h1>Tutorial</h1>
-</div>
-</div>
+<img src='https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/images/icons/bookBig.png' height='128px'/>
+##[Tutorial](https://github.com/htl-leonding/2016_3CHIF_OnTopCalc/wiki/tutorial)
