@@ -1,4 +1,4 @@
-#Projekt drucken
+# Projekt drucken
 
 [[images/tutorial/printSelection.PNG]]
 
@@ -12,7 +12,7 @@
 
 **5. Letzte PDF anzeigen:** Es wird die letzte PDF erneut angezeigt.
 
-###Druckeinstellungen
+### Druckeinstellungen
 
 [[images/tutorial/print.PNG]]
 
