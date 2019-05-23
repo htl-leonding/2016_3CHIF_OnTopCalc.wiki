@@ -1,4 +1,4 @@
-#Optionen
+# Optionen
 [[images/tutorial/Options.PNG]]
 
 **1. Wiederherstellen:** Das gewählte Projekt wird wiederhergestellt.
